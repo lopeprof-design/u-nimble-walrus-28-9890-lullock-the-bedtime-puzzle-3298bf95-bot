@@ -1,0 +1,41 @@
+/* Lullock — the slow moon. The page stays out of the way: a dark room, the
+   moon centred, one quiet line of keys beneath it. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0d1126;
+  height: 100%;
+}
+
+.stage {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#moon {
+  width: min(1160px, 92vw);
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(20, 28, 64, 0.9);
+  cursor: grab;
+  touch-action: none;
+}
+
+#moon:active {
+  cursor: grabbing;
+}
+
+.keys {
+  margin: 0;
+  font: 14px Georgia, serif;
+  color: #8f8aa5;
+  text-align: center;
+}
